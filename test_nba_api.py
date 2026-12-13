@@ -1,24 +1,40 @@
+import time
+from pathlib import Path
 from nba_api.stats.endpoints import leaguegamelog
 
-print("Downloading 2025-26 NBA data...")
+seasons = [
+    "2019-20",
+    "2020-21",
+    "2021-22",
+    "2022-23",
+    "2023-24"
+]
 
-games = leaguegamelog.LeagueGameLog(
-    season="2025-26",
-    season_type_all_star="Regular Season"
-)
+for season in seasons:
 
-df = games.get_data_frames()[0]
+    filename = f"nba_{season.replace('-', '_')}_raw.xlsx"
 
-print("\nNumber of rows:")
-print(len(df))
+    if Path(filename).exists():
+        print(f"{filename} already exists. Skipping...")
+        continue
 
-print("\nColumns:")
-print(df.columns.tolist())
+    print(f"\nDownloading {season} NBA data...")
 
-print("\nFirst 10 rows:")
-print(df.head(10))
+    games = leaguegamelog.LeagueGameLog(
+        season=season,
+        season_type_all_star="Regular Season",
+        timeout=60
+    )
 
-# Save as Excel
-df.to_excel("nba_2025_26_raw.xlsx", index=False)
+    df = games.get_data_frames()[0]
 
-print("\nExcel file saved successfully!")
+    print(f"Number of rows: {len(df)}")
+    print(f"Number of games: {df['GAME_ID'].nunique()}")
+
+    df.to_excel(filename, index=False)
+
+    print(f"Saved: {filename}")
+
+    time.sleep(5)
+
+print("\nAll seasons downloaded successfully!")

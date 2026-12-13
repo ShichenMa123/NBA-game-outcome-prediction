@@ -1,0 +1,33 @@
+Season,Model,Features,Best Params,CV MAE,MAE,RMSE,R2
+2024-25,Linear Regression,Original Last5,{},11.449232250656728,11.739500716939563,14.947152815441807,0.13765716890429858
+2025-26,Linear Regression,Original Last5,{},11.449232250656728,12.244032753471188,15.570332119600808,0.115704476822164
+2024-25,Linear Regression,Original Last10,{},11.244824254775237,11.484613047552537,14.67942326237874,0.16827262856264835
+2025-26,Linear Regression,Original Last10,{},11.244824254775237,11.825353817604539,15.070803758812914,0.1715343556017378
+2024-25,Linear Regression,Enhanced Last5,{},11.026930784555363,11.107578987015192,14.19439500568688,0.22232742884587897
+2025-26,Linear Regression,Enhanced Last5,{},11.026930784555363,11.561226841889015,14.794967779505084,0.20158309976555722
+2024-25,Linear Regression,Enhanced Last10,{},11.032501115647847,11.094112616559308,14.21536609877175,0.22002783224641032
+2025-26,Linear Regression,Enhanced Last10,{},11.032501115647847,11.55127992904081,14.743579198138777,0.20711988184704055
+2024-25,KNN Regression,Original Last5,"{'model__n_neighbors': 100, 'model__p': 1, 'model__weights': 'uniform'}",11.607102937445598,11.983174603174604,15.197559530604725,0.10852182671389676
+2025-26,KNN Regression,Original Last5,"{'model__n_neighbors': 100, 'model__p': 1, 'model__weights': 'uniform'}",11.607102937445598,12.595462184873949,15.824389683972482,0.08661134712578278
+2024-25,KNN Regression,Original Last10,"{'model__n_neighbors': 100, 'model__p': 2, 'model__weights': 'distance'}",11.36086154360609,11.831149284533916,15.006973644309069,0.13074089644985276
+2025-26,KNN Regression,Original Last10,"{'model__n_neighbors': 100, 'model__p': 2, 'model__weights': 'distance'}",11.36086154360609,12.187211921689562,15.444118530550512,0.12998262495868107
+2024-25,KNN Regression,Enhanced Last5,"{'model__n_neighbors': 100, 'model__p': 1, 'model__weights': 'distance'}",11.065900165410316,11.429713458925505,14.530048100163278,0.18511352072909726
+2025-26,KNN Regression,Enhanced Last5,"{'model__n_neighbors': 100, 'model__p': 1, 'model__weights': 'distance'}",11.065900165410316,11.74363595634026,15.039071706991042,0.1750194037932068
+2024-25,KNN Regression,Enhanced Last10,"{'model__n_neighbors': 75, 'model__p': 1, 'model__weights': 'distance'}",11.009696228716916,11.432061741013369,14.533390486782142,0.1847385764878181
+2025-26,KNN Regression,Enhanced Last10,"{'model__n_neighbors': 75, 'model__p': 1, 'model__weights': 'distance'}",11.009696228716916,11.714993693782798,14.969496090725046,0.18263500167079272
+2024-25,Random Forest Regression,Original Last5,"{'model__max_depth': 8, 'model__max_features': 'sqrt', 'model__min_samples_leaf': 30, 'model__n_estimators': 200}",11.498861478647196,11.843337242832785,15.013977279329405,0.12992935452966825
+2025-26,Random Forest Regression,Original Last5,"{'model__max_depth': 8, 'model__max_features': 'sqrt', 'model__min_samples_leaf': 30, 'model__n_estimators': 200}",11.498861478647196,12.398279783600117,15.681202695838062,0.10306615733939706
+2024-25,Random Forest Regression,Original Last10,"{'model__max_depth': 8, 'model__max_features': 'sqrt', 'model__min_samples_leaf': 15, 'model__n_estimators': 200}",11.287574010108932,11.685531507630756,14.803711254401975,0.1541288374528058
+2025-26,Random Forest Regression,Original Last10,"{'model__max_depth': 8, 'model__max_features': 'sqrt', 'model__min_samples_leaf': 15, 'model__n_estimators': 200}",11.287574010108932,12.01111498787085,15.272639594980145,0.14919529971234646
+2024-25,Random Forest Regression,Enhanced Last5,"{'model__max_depth': 8, 'model__max_features': 'sqrt', 'model__min_samples_leaf': 15, 'model__n_estimators': 200}",10.965323295194041,11.279708792383536,14.361936927812064,0.2038607446157472
+2025-26,Random Forest Regression,Enhanced Last5,"{'model__max_depth': 8, 'model__max_features': 'sqrt', 'model__min_samples_leaf': 15, 'model__n_estimators': 200}",10.965323295194041,11.618653520507877,14.864228911486158,0.19409018757451535
+2024-25,Random Forest Regression,Enhanced Last10,"{'model__max_depth': None, 'model__max_features': 'sqrt', 'model__min_samples_leaf': 30, 'model__n_estimators': 100}",10.951990421669297,11.28271967753635,14.388824550687204,0.20087697856806752
+2025-26,Random Forest Regression,Enhanced Last10,"{'model__max_depth': None, 'model__max_features': 'sqrt', 'model__min_samples_leaf': 30, 'model__n_estimators': 100}",10.951990421669297,11.561130242616674,14.80707766669576,0.2002755341478789
+2024-25,Quantile Regression,Original Last5,{'model__alpha': 0.01},11.446760918664292,11.772112748214123,14.976028024357799,0.13432216842759803
+2025-26,Quantile Regression,Original Last5,{'model__alpha': 0.01},11.446760918664292,12.268694255958867,15.587200706077976,0.1137873827384569
+2024-25,Quantile Regression,Original Last10,{'model__alpha': 0.01},11.251775818753964,11.500131488055281,14.68094896268094,0.16809972903872938
+2025-26,Quantile Regression,Original Last10,{'model__alpha': 0.01},11.251775818753964,11.859756622866582,15.113569799675025,0.16682585221245927
+2024-25,Quantile Regression,Enhanced Last5,{'model__alpha': 0.01},10.95010078518666,11.18368573896304,14.255344246849742,0.21563460181520044
+2025-26,Quantile Regression,Enhanced Last5,{'model__alpha': 0.01},10.95010078518666,11.618239451649401,14.883540996300315,0.19199469923979806
+2024-25,Quantile Regression,Enhanced Last10,{'model__alpha': 0.01},10.970027507791752,11.139580690887819,14.231169322615223,0.21829267803057983
+2025-26,Quantile Regression,Enhanced Last10,{'model__alpha': 0.01},10.970027507791752,11.59184887547797,14.848177214907594,0.19582983179340197
