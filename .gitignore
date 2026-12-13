@@ -216,3 +216,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Legacy project files
+/Model_old.ipynb
+/processed_data.csv
+/nba_2024_25_closing_line.csv
+/nba_2025_26_closing_line.csv
